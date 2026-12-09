@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Shilong Lei (雷世龙)"
 title_separator          : "-"
 name                     : &name "Shilong Lei"
-description              : &description "AI/ML Systems · Large-scale training & inference infrastructure"
+description              : &description "LLM inference, compilers, and distributed ML systems"
 url                      : "https://markshilong.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "markshilong/markshilong.github.io"
@@ -24,9 +24,9 @@ author:
   avatar           : "profile.png"
   name             : "Shilong Lei"
   pronouns         : "he/him" # example: "she/her"  
-  bio              : "M.S. CS · AI/ML Systems"
-  location         : "Bay Area / Seattle, U.S."
-  employer         : "Waymo (Jul 2026)"
+  bio              : "LLM Inference · Compilers · Distributed ML Systems"
+  location         : "San Francisco Bay Area"
+  employer         : "Senior Software Engineer at SambaNova"
   uri              : # URL
   email            : "shilonghappy@gmail.com" 
 
@@ -58,7 +58,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "shilong-lei-b61368234"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
