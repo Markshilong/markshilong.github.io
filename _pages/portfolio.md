@@ -5,7 +5,7 @@ permalink: /portfolio/
 author_profile: true
 ---
 
-Please find my portfolio here: [pdf link](../files/portfolio.pdf).
+Please find my portfolio here: [Google Slides](https://docs.google.com/presentation/d/104lrohof38yl9wjPgXLMUxZQWvqg-T0qqzImDIG4PRM/edit?slide=id.p#slide=id.p).
 
 
 ## SimpleFSDP: Automatic Selective Unsharding for Efficient ML Systems & Distributed Training
