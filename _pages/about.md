@@ -7,22 +7,18 @@ redirect_from:
   - /about.html
 ---
 
-I recently graduated with an M.S. in Computer Science from Purdue University, where I previously pursued a Ph.D. advised by [Prof. Chunyi Peng](https://www.cs.purdue.edu/homes/chunyi/). Before that, I was advised by [Prof. Xuehai Qian](https://hpc.cs.tsinghua.edu.cn/en/info/1537/2730.htm) for one and a half years. Before joining Purdue, I received my B.E. in Automation from Tsinghua University.
+I’m a Senior Software Engineer at SambaNova, working on LLM inference performance across the runtime and compiler. I focus on speculative decoding, long-context attention, and hybrid Transformer, state-space, and mixture-of-experts models on multi-chip accelerators.
 
-My work focuses on large-scale ML / LLM training and serving, distributed training systems (FSDP, ZeRO, data/model parallelism), training and inference efficiency, GPU/CPU memory optimization, and performance profiling for production-scale AI workloads. I have built ML infrastructure across both industry and research, including internships at ByteDance Seed and Meta Ads Infra. I enjoy building scalable ML systems and solving challenging performance bottlenecks in real-world environments.
+Previously, I worked on sequence parallelism for long-context training at Waymo, PyTorch FSDP training efficiency at Meta, and large-scale LLM and diffusion model training simulation at ByteDance Seed.
 
-## Open to Opportunities
+## Education
 
-I am actively exploring **full-time opportunities starting Summer/Fall 2026**.
-
-**Target roles:** ML Infrastructure / Platform Engineer · LLM Training & Inference Engineer · AI/ML Systems Engineer
-
-**Location:** Bay Area and Seattle preferred; open to other U.S. locations.
-
-If your team is hiring for AI infrastructure, ML systems, or LLM training/serving roles, I'd be happy to connect — please reach out via [email](mailto:shilonghappy@gmail.com).
+- **Purdue University** — PhD student (master out), Computer Science · Aug 2022 – May 2026. I earned an M.S. in Computer Science and worked with [Prof. Chunyi Peng](https://www.cs.purdue.edu/homes/chunyi/) and [Prof. Xuehai Qian](https://hpc.cs.tsinghua.edu.cn/en/info/1537/2730.htm).
+- **Tsinghua University** — B.E. in Automation · 2022.
 
 ## News
-- [7/2026] Starting Software Engineering Internship at Waymo – AI Training Infrastructure.
+- [10/2026] Joined SambaNova as a Senior Software Engineer working on LLM inference performance.
+- [7/2026] Joined Waymo as a Software Engineer Intern in ML Systems.
 - [5/2025] Started Research Scientist internship at Meta Platforms – Ads Training Infra, Sunnyvale, CA, working on Distributed ML Systems.
 - [11/20/2024] Jiaxin Du and I received MobiCom 2024 Best Poster Award.
 - [11/1/2024] Our short paper "D-AirPatrol: A Dual-Layer Architecture for Traffic Patrol From the Sky" has been accepted by MobiCom'24.
@@ -30,8 +26,14 @@ If your team is hiring for AI infrastructure, ML systems, or LLM training/servin
 
 ## Experience
 
-- Waymo  
-  Software Engineering Intern, AI Training Infrastructure · Starting Jul 2026
+- **SambaNova, San Jose, CA** — Senior Software Engineer, Inference Performance · Oct 2026 – Present
+  - Bring up and optimize hybrid Transformer, state-space, and mixture-of-experts models on multi-chip accelerators.
+  - Build multi-token prediction (MTP) speculative decoding and optimize state management and long-context attention.
+  - Develop reusable linear attention and state-space model components for the inference compiler.
+
+- **Waymo, Sunnyvale, CA** — Software Engineer Intern, ML Systems · Jul 2026 – Sep 2026
+  - Built sequence parallelism for long-context autonomous driving models using distributed attention in JAX on TPUs.
+  - Integrated sequence parallelism with streaming training and Splash Attention, verified numerical correctness, and benchmarked compute, memory, and communication trade-offs.
 
 - Meta Platforms – Ads Training Infra, Sunnyvale, CA  
   Research Scientist Intern in Distributed ML Systems (Mentor: Shuai Yang), May 2025 – Aug 2025  
