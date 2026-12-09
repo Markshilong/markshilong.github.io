@@ -57,7 +57,7 @@ Previously, I worked on sequence parallelism for long-context training at Waymo,
 
 ## Portfolio
 Please go to the portfolio page: [Portfolio](/portfolio/)
-Please find my portfolio here: [pdf link](../files/portfolio.pdf).
+Please find my portfolio here: [Google Slides](https://docs.google.com/presentation/d/104lrohof38yl9wjPgXLMUxZQWvqg-T0qqzImDIG4PRM/edit?slide=id.p#slide=id.p).
 
 ## Awards
 - MobiCom'24 Best Poster Award;   _Oct 2024_
